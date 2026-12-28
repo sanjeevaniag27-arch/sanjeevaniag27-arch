@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Sanjeevani 👋
 
-<!--
-**sanjeevaniag27-arch/sanjeevaniag27-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Computer Engineering student from Pune, India.
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- Git and GitHub
+- Python
+- Java
+- Data Structures and Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Interests
+- Artificial Intelligence and Machine Learning
+- Software Engineering
+
+## 🔭 Looking for
+AI/ML and software engineering internships.
+
+## 📫 Reach me
+- GitHub: [@sanjeevaniag27-arch](https://github.com/sanjeevaniag27-arch)
